@@ -1423,7 +1423,7 @@
   transform: translateX(-50%) translateY(0);
 }
 
-/* First-Visit Discreet 90s Theme Notice Popup */
+/* First-Visit Discreet Theme Explorer Notice Popup */
 .theme-welcome-notice {
   position: fixed;
   left: 12px;
@@ -1431,12 +1431,14 @@
   bottom: 14px;
   z-index: 95;
   width: auto;
-  padding: 14px 16px;
+  padding: 15px 16px;
   background: var(--bg-card);
   color: var(--text);
-  border: 2px solid var(--accent);
+  border: 1px solid var(--accent);
   border-radius: var(--radius);
-  box-shadow: 4px 4px 0 #ff00d4, 0 18px 40px rgba(0, 0, 0, 0.55);
+  box-shadow: 0 20px 44px -12px rgba(0, 0, 0, 0.58), 0 0 0 1px rgba(56, 189, 248, 0.14);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
   display: flex;
   flex-direction: column;
   gap: 10px;
@@ -1451,9 +1453,8 @@
     left: 20px;
     right: auto;
     bottom: 24px;
-    width: 340px;
+    width: 356px;
     max-width: calc(100vw - 40px);
-    box-shadow: 6px 6px 0 #ff00d4, 0 18px 40px rgba(0, 0, 0, 0.55);
   }
 }
 
@@ -1476,26 +1477,29 @@
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.06em;
-  color: #ffe600;
+  color: var(--accent);
 }
 
 .theme-welcome-close {
-  width: 24px;
-  height: 24px;
+  width: 26px;
+  height: 26px;
+  border-radius: 7px;
   border: 1px solid var(--border);
   background: transparent;
-  color: var(--text);
-  font-size: 0.9rem;
+  color: var(--text-muted);
+  font-size: 1rem;
   line-height: 1;
   cursor: pointer;
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  transition: all 0.18s ease;
 }
 
 .theme-welcome-close:hover {
   border-color: var(--accent);
   color: var(--accent);
+  background: var(--accent-soft);
 }
 
 .theme-welcome-text {

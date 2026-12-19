@@ -1,11 +1,11 @@
 /* ============================================================================
-   THEME.JS — 6 Temas (Anos 90 como padrão), Aviso Discreto na 1ª Visita e UI
+   THEME.JS — 6 Temas (Escuro como padrão), Aviso Discreto na 1ª Visita e UI
    ============================================================================ */
 
 (function () {
-  const DEFAULT_THEME = 'retro90s';
+  const DEFAULT_THEME = 'dark';
   const STORAGE_THEME_KEY = 'daniel-portfolio-theme';
-  const STORAGE_NOTICE_KEY = 'daniel-portfolio-90s-notice-dismissed';
+  const STORAGE_NOTICE_KEY = 'daniel-portfolio-themes-notice-dismissed';
 
   const VALID_THEMES = ['dark', 'light', 'retro90s', 'win98', 'winxp', 'terminal'];
 
@@ -53,7 +53,7 @@
     return theme;
   }
 
-  function dismiss90sNotice(persist) {
+  function dismissThemesNotice(persist) {
     const notice = document.getElementById('theme-welcome-notice');
     if (notice) notice.classList.remove('show');
     if (persist) {
@@ -94,8 +94,8 @@
       if (check) check.textContent = isActive ? '✓' : '';
     });
 
-    if (opts.userInitiated && validTheme !== 'retro90s') {
-      dismiss90sNotice(true);
+    if (opts.userInitiated) {
+      dismissThemesNotice(true);
     }
   }
 
@@ -135,7 +135,7 @@
         prefsTrigger.setAttribute('aria-expanded', String(willOpen));
         if (willOpen) {
           closeMobileDrawer();
-          dismiss90sNotice(true);
+          dismissThemesNotice(true);
         }
       });
 
@@ -177,32 +177,40 @@
     });
   }
 
-  function initFirstVisit90sNotice() {
+  function initFirstVisitThemesNotice() {
     const notice = document.getElementById('theme-welcome-notice');
     if (!notice) return;
 
-    const closeBtn = document.getElementById('notice-90s-close');
-    const openThemesBtn = document.getElementById('notice-90s-open-themes');
-    const quickDarkBtn = document.getElementById('notice-90s-dark');
+    const closeBtn = document.getElementById('notice-themes-close');
+    const openThemesBtn = document.getElementById('notice-themes-open');
+    const quickTerminalBtn = document.getElementById('notice-themes-terminal');
+    const quickRetroBtn = document.getElementById('notice-themes-retro');
 
     if (closeBtn) {
-      closeBtn.addEventListener('click', () => dismiss90sNotice(true));
+      closeBtn.addEventListener('click', () => dismissThemesNotice(true));
+    }
+
+    if (quickTerminalBtn) {
+      quickTerminalBtn.addEventListener('click', () => {
+        setTheme('terminal', { userInitiated: true });
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+    }
+
+    if (quickRetroBtn) {
+      quickRetroBtn.addEventListener('click', () => {
+        setTheme('retro90s', { userInitiated: true });
+      });
     }
 
     if (openThemesBtn) {
       openThemesBtn.addEventListener('click', (e) => {
         e.stopPropagation();
-        dismiss90sNotice(true);
+        dismissThemesNotice(true);
         window.scrollTo({ top: 0, behavior: 'smooth' });
         setTimeout(() => {
           if (window.openPrefsPopover) window.openPrefsPopover();
         }, 220);
-      });
-    }
-
-    if (quickDarkBtn) {
-      quickDarkBtn.addEventListener('click', () => {
-        setTheme('dark', { userInitiated: true });
       });
     }
 
@@ -211,12 +219,10 @@
       alreadyDismissed = localStorage.getItem(STORAGE_NOTICE_KEY) === '1';
     } catch (e) {}
 
-    if (!alreadyDismissed && currentTheme === 'retro90s') {
+    if (!alreadyDismissed) {
       setTimeout(() => {
-        if (currentTheme === 'retro90s') {
-          notice.classList.add('show');
-        }
-      }, 650);
+        notice.classList.add('show');
+      }, 750);
     }
   }
 
@@ -244,6 +250,6 @@
   document.addEventListener('DOMContentLoaded', () => {
     initPreferencesUI();
     initSavedTheme();
-    initFirstVisit90sNotice();
+    initFirstVisitThemesNotice();
   });
 })();

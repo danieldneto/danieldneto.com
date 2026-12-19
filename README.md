@@ -11,10 +11,10 @@ Construído com **HTML5, CSS3 e JavaScript puro (Vanilla JS)**, sem frameworks p
 - **Portfólio & Currículo integrados**: apresentação técnica, competências organizadas em bento grid, linha do tempo profissional, formação acadêmica e certificações.
 - **Bilíngue (Português BR & English US)**: alternância instantânea de idioma pelo seletor do cabeçalho, parâmetro de URL (`?lang=en` / `?lang=pt`) ou terminal CLI (`lang en`), com persistência em `localStorage`.
 - **Exportação direta para Currículo em PDF (`@media print`)**: botão dedicado na página inicial que aplica uma folha de estilos executiva em A4, independente do tema ativo na tela.
-- **6 Temas Visuais Interativos** (persistidos via `localStorage` entre todas as páginas, com **Anos 90** como tema principal e aviso discreto na primeira visita informando os demais temas):
-  - **Anos 90** — estética GeoCities com letreiro animado e contador de visitantes *(padrão)*
-  - **Escuro** — dark mode editorial moderno
+- **6 Temas Visuais Interativos** (persistidos via `localStorage` entre todas as páginas, com **Escuro** como padrão e aviso discreto na primeira visita convidando a explorar os demais estilos):
+  - **Escuro** — dark mode editorial moderno *(padrão)*
   - **Claro** — tema claro de alto contraste
+  - **Anos 90** — estética GeoCities com letreiro animado e contador de visitantes
   - **Windows 98** — janelas com moldura bevel clássica, barra de tarefas e relógio em tempo real
   - **Windows XP** — estilo Luna/Bliss com botões arredondados e barra iniciar
   - **Terminal Verde (CRT)** — visual fosforescente com scanlines e **CLI interativo funcional** (`help`, `whoami`, `skills`, `projetos`, `artigos`, `ler <slug>`, `links`, `lang <pt|en>`, `cv`, `tema <nome>`, `clear`)

@@ -35,12 +35,13 @@
       'theme.terminal': 'Terminal',
       'lang.switched': 'Idioma alterado para Português (BR).',
 
-      // First-visit 90s notice
-      'notice90s.badge': 'Tema Anos 90 ativo',
-      'notice90s.text': 'Você está vendo o site no tema retrô Anos 90! Prefere um visual moderno? Há mais 5 temas disponíveis (Escuro, Claro, Win 98, Win XP e Terminal).',
-      'notice90s.switchBtn': 'Ver temas',
-      'notice90s.darkBtn': 'Ir para Escuro',
-      'notice90s.closeAria': 'Fechar aviso de tema',
+      // First-visit theme explorer notice
+      'notice.themes.badge': '🎨 6 temas interativos',
+      'notice.themes.text': 'Você está no tema Escuro. Quer explorar um diferencial? Teste o site em modo Terminal (CLI), Anos 90, Win 98, Win XP ou Claro!',
+      'notice.themes.terminalBtn': 'Terminal',
+      'notice.themes.retroBtn': 'Anos 90',
+      'notice.themes.allBtn': 'Ver todos',
+      'notice.themes.closeAria': 'Fechar aviso de temas',
 
       // Marquee & Retro Strip
       'marquee.home': '*** BEM-VINDO AO DANIELDNETO.COM *** PORTFÓLIO, CURRÍCULO & ARTIGOS *** FULL STACK • DEVOPS • LINUX • CLOUD • JAVA • NODE.JS • MOBILE ***',
@@ -228,12 +229,13 @@
       'theme.terminal': 'Terminal',
       'lang.switched': 'Language switched to English (US).',
 
-      // First-visit 90s notice
-      'notice90s.badge': '90s Theme Active',
-      'notice90s.text': 'You are viewing the retro 90s theme! Prefer a clean modern look? You can switch across 6 themes (Dark, Light, Win 98, Win XP & Terminal) anytime.',
-      'notice90s.switchBtn': 'Browse themes',
-      'notice90s.darkBtn': 'Switch to Dark',
-      'notice90s.closeAria': 'Dismiss theme notice',
+      // First-visit theme explorer notice
+      'notice.themes.badge': '🎨 6 interactive themes',
+      'notice.themes.text': 'You are viewing the Dark theme. Want to try a fun twist? Explore this portfolio in Terminal (CLI), 90s, Win 98, Win XP, or Light mode!',
+      'notice.themes.terminalBtn': 'Terminal',
+      'notice.themes.retroBtn': '90s',
+      'notice.themes.allBtn': 'View all',
+      'notice.themes.closeAria': 'Dismiss themes notice',
 
       // Marquee & Retro Strip
       'marquee.home': '*** WELCOME TO DANIELDNETO.COM *** PORTFOLIO, RESUME & ARTICLES *** FULL STACK • DEVOPS • LINUX • CLOUD • JAVA • NODE.JS • MOBILE ***',

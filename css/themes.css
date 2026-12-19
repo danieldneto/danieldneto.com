@@ -52,11 +52,12 @@
   border-radius: 18px;
 }
 
-[data-theme="dark"] .prefs-popover {
+[data-theme="dark"] .prefs-popover,
+[data-theme="dark"] .theme-welcome-notice {
   background: rgba(12, 19, 34, 0.96);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-  border-color: rgba(56, 189, 248, 0.3);
+  border-color: rgba(56, 189, 248, 0.32);
 }
 
 /* ============================================================================
@@ -244,7 +245,8 @@
   border-color: #ffe600;
 }
 
-[data-theme="retro90s"] .prefs-popover {
+[data-theme="retro90s"] .prefs-popover,
+[data-theme="retro90s"] .theme-welcome-notice {
   background: #080028;
   border: 2px solid #00f7ff;
   border-radius: 0;

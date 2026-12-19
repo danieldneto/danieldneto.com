@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pt-BR" data-theme="retro90s">
+<html lang="pt-BR" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -10,7 +10,7 @@
   />
   <meta name="author" content="Daniel Douglas Melo Gomes Neto" />
   <meta name="robots" content="index, follow, max-image-preview:large" />
-  <meta name="theme-color" content="#05001c" />
+  <meta name="theme-color" content="#070b14" />
 
   <link rel="canonical" href="https://danieldneto.com/pages/artigos.html" />
   <link rel="alternate" hreflang="pt-BR" href="https://danieldneto.com/pages/artigos.html" />
@@ -52,7 +52,7 @@
       try {
         var saved = localStorage.getItem('daniel-portfolio-theme');
         if (saved === '90s') saved = 'retro90s';
-        document.documentElement.setAttribute('data-theme', saved || 'retro90s');
+        document.documentElement.setAttribute('data-theme', saved || 'dark');
       } catch (e) {}
     })();
   </script>
@@ -129,7 +129,7 @@
           <div class="prefs-wrapper">
             <button id="prefs-trigger" type="button" class="prefs-trigger" aria-haspopup="true" aria-expanded="false" aria-controls="prefs-popover">
               <span aria-hidden="true">🎨</span>
-              <span id="prefs-current-theme">Anos 90</span>
+              <span id="prefs-current-theme">Escuro</span>
               <span style="opacity: 0.4;" aria-hidden="true">·</span>
               <span id="prefs-current-lang" class="prefs-lang-pill">PT</span>
               <span class="chevron" aria-hidden="true">▾</span>
@@ -142,16 +142,16 @@
             <div id="prefs-popover" class="prefs-popover" role="dialog" aria-label="Preferências de tema e idioma">
               <div class="prefs-section-title" data-i18n="prefs.themeTitle">Tema visual (6 estilos)</div>
               <div class="prefs-theme-grid">
-                <button type="button" class="prefs-option" data-theme-btn="retro90s">
-                  <span class="prefs-option-left"><span class="theme-swatch" style="background: linear-gradient(135deg, #ff00d4 50%, #00f7ff 50%);"></span><span data-i18n="theme.retro90s">Anos 90</span></span>
-                  <span class="check-mark" aria-hidden="true"></span>
-                </button>
                 <button type="button" class="prefs-option" data-theme-btn="dark">
                   <span class="prefs-option-left"><span class="theme-swatch" style="background: linear-gradient(135deg, #070b14 50%, #38bdf8 50%);"></span><span data-i18n="theme.dark">Escuro</span></span>
                   <span class="check-mark" aria-hidden="true"></span>
                 </button>
                 <button type="button" class="prefs-option" data-theme-btn="light">
                   <span class="prefs-option-left"><span class="theme-swatch" style="background: linear-gradient(135deg, #f8fafc 50%, #2563eb 50%);"></span><span data-i18n="theme.light">Claro</span></span>
+                  <span class="check-mark" aria-hidden="true"></span>
+                </button>
+                <button type="button" class="prefs-option" data-theme-btn="retro90s">
+                  <span class="prefs-option-left"><span class="theme-swatch" style="background: linear-gradient(135deg, #ff00d4 50%, #00f7ff 50%);"></span><span data-i18n="theme.retro90s">Anos 90</span></span>
                   <span class="check-mark" aria-hidden="true"></span>
                 </button>
                 <button type="button" class="prefs-option" data-theme-btn="win98">
@@ -253,22 +253,23 @@
         <a href="https://github.com/danieldneto" target="_blank" rel="noopener noreferrer">GitHub</a>
         <a href="https://www.linkedin.com/in/danieldneto" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         <a href="https://github.com/danieldneto/danieldneto.com" target="_blank" rel="noopener noreferrer" data-i18n="footer.source">Código deste site</a>
-        <span><span data-i18n="footer.activeTheme">Tema ativo:</span> <strong id="active-theme-label" class="t-accent">Anos 90</strong></span>
+        <span><span data-i18n="footer.activeTheme">Tema ativo:</span> <strong id="active-theme-label" class="t-accent">Escuro</strong></span>
       </div>
     </footer>
   </main>
 
   <aside id="theme-welcome-notice" class="theme-welcome-notice" role="status" aria-live="polite">
     <div class="theme-welcome-head">
-      <span class="theme-welcome-badge" data-i18n="notice90s.badge">✨ Tema Anos 90 ativo</span>
-      <button type="button" id="notice-90s-close" class="theme-welcome-close" data-i18n-aria="notice90s.closeAria" aria-label="Fechar aviso de tema">×</button>
+      <span class="theme-welcome-badge" data-i18n="notice.themes.badge">🎨 6 temas interativos</span>
+      <button type="button" id="notice-themes-close" class="theme-welcome-close" data-i18n-aria="notice.themes.closeAria" aria-label="Fechar aviso de temas">×</button>
     </div>
-    <p class="theme-welcome-text" data-i18n="notice90s.text">
-      Você está vendo o site no tema retrô Anos 90! Prefere um visual moderno? Há mais 5 temas disponíveis (Escuro, Claro, Win 98, Win XP e Terminal).
+    <p class="theme-welcome-text" data-i18n="notice.themes.text">
+      Você está no tema Escuro. Quer explorar um diferencial? Teste o site em modo Terminal (CLI), Anos 90, Win 98, Win XP ou Claro!
     </p>
     <div class="theme-welcome-actions">
-      <button type="button" id="notice-90s-open-themes" class="t-btn-primary t-btn-sm" data-i18n="notice90s.switchBtn">Ver temas</button>
-      <button type="button" id="notice-90s-dark" class="t-btn-secondary t-btn-sm" data-i18n="notice90s.darkBtn">Ir para Escuro</button>
+      <button type="button" id="notice-themes-terminal" class="t-btn-primary t-btn-sm" data-i18n="notice.themes.terminalBtn">Terminal</button>
+      <button type="button" id="notice-themes-retro" class="t-btn-secondary t-btn-sm" data-i18n="notice.themes.retroBtn">Anos 90</button>
+      <button type="button" id="notice-themes-open" class="t-btn-ghost t-btn-sm" data-i18n="notice.themes.allBtn">Ver todos</button>
     </div>
   </aside>
 
