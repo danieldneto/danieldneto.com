@@ -38,8 +38,9 @@
   background-image:
     radial-gradient(ellipse 72% 40% at 18% 0%, rgba(126, 166, 224, 0.085), transparent 62%),
     radial-gradient(ellipse 52% 36% at 86% 6%, rgba(148, 163, 184, 0.055), transparent 58%),
-    radial-gradient(rgba(148, 163, 184, 0.14) 1px, transparent 1px);
-  background-size: 100% 100%, 100% 100%, 28px 28px;
+    linear-gradient(to right, rgba(226, 232, 240, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(226, 232, 240, 0.045) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 40px 40px, 40px 40px;
 }
 
 [data-theme="dark"] .hero-title {
@@ -108,8 +109,9 @@
   background-image:
     radial-gradient(ellipse 75% 42% at 14% 0%, rgba(22, 78, 99, 0.075), transparent 62%),
     radial-gradient(ellipse 60% 38% at 88% 6%, rgba(180, 148, 108, 0.1), transparent 58%),
-    radial-gradient(rgba(23, 26, 33, 0.12) 1px, transparent 1px);
-  background-size: 100% 100%, 100% 100%, 28px 28px;
+    linear-gradient(to right, rgba(23, 26, 33, 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(23, 26, 33, 0.055) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 40px 40px, 40px 40px;
 }
 
 [data-theme="light"] .t-card {
