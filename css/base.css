@@ -16,24 +16,24 @@
   --radius-pill: 9999px;
 
   /* Default fallback tokens (overridden by themes.css) */
-  --bg: #070b14;
-  --bg-elevated: #0e1525;
-  --bg-card: rgba(15, 23, 42, 0.78);
-  --bg-card-hover: rgba(20, 31, 56, 0.92);
-  --bg-subtle: rgba(148, 163, 184, 0.08);
-  --text: #f1f5f9;
-  --text-muted: #94a3b8;
-  --text-faint: #64748b;
-  --accent: #38bdf8;
-  --accent-2: #818cf8;
-  --accent-soft: rgba(56, 189, 248, 0.12);
-  --accent-contrast: #070b14;
-  --border: rgba(148, 163, 184, 0.16);
-  --border-strong: rgba(148, 163, 184, 0.28);
-  --nav-bg-scrolled: rgba(9, 14, 26, 0.84);
-  --nav-border-scrolled: rgba(56, 189, 248, 0.26);
-  --nav-shadow-scrolled: 0 20px 44px -14px rgba(0, 0, 0, 0.75), 0 0 0 1px rgba(255, 255, 255, 0.04);
-  --card-shadow: 0 16px 38px -16px rgba(0, 0, 0, 0.6);
+  --bg: #0a0c10;
+  --bg-elevated: #11141c;
+  --bg-card: #11141b;
+  --bg-card-hover: #161a24;
+  --bg-subtle: rgba(226, 232, 240, 0.045);
+  --text: #edf0f5;
+  --text-muted: #96a0b2;
+  --text-faint: #677285;
+  --accent: #7ea6e0;
+  --accent-2: #a5b8d4;
+  --accent-soft: rgba(126, 166, 224, 0.11);
+  --accent-contrast: #0a0c10;
+  --border: rgba(226, 232, 240, 0.09);
+  --border-strong: rgba(226, 232, 240, 0.18);
+  --nav-bg-scrolled: rgba(13, 16, 23, 0.88);
+  --nav-border-scrolled: rgba(126, 166, 224, 0.24);
+  --nav-shadow-scrolled: 0 18px 42px -14px rgba(0, 0, 0, 0.78), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  --card-shadow: 0 1px 0 rgba(255, 255, 255, 0.04) inset, 0 16px 38px -18px rgba(0, 0, 0, 0.72);
   --status-ok: #22c55e;
 }
 
