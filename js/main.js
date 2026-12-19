@@ -141,9 +141,70 @@
     }
   }
 
+  function initHeroPopoutParallax() {
+    const stage = document.getElementById('hero-popout-stage');
+    const backdrop = document.getElementById('hero-popout-backdrop');
+    const img = document.getElementById('hero-popout-img');
+    if (!stage || !backdrop || !img) return;
+
+    const prefersReduced =
+      window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const finePointer =
+      window.matchMedia && window.matchMedia('(pointer: fine)').matches;
+
+    if (prefersReduced || !finePointer) return;
+
+    stage.addEventListener('mousemove', (e) => {
+      const rect = stage.getBoundingClientRect();
+      const nx = (e.clientX - rect.left) / rect.width - 0.5;
+      const ny = (e.clientY - rect.top) / rect.height - 0.5;
+
+      backdrop.style.transform = `translate3d(${(-nx * 7).toFixed(1)}px, ${(-ny * 7).toFixed(1)}px, 0)`;
+      img.style.transform = `translate3d(${(nx * 10).toFixed(1)}px, ${(-6 + ny * 6).toFixed(1)}px, 0) scale(1.03)`;
+    });
+
+    stage.addEventListener('mouseleave', () => {
+      backdrop.style.transform = '';
+      img.style.transform = '';
+    });
+  }
+
+  function initStaggeredCards() {
+    const prefersReduced =
+      window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (prefersReduced || !('IntersectionObserver' in window)) return;
+
+    const groups = document.querySelectorAll('.skills-grid, .projects-grid, .education-grid, .timeline');
+    if (!groups.length) return;
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          const items = entry.target.children;
+          Array.from(items).forEach((item, idx) => {
+            item.style.transitionDelay = `${idx * 65}ms`;
+            item.classList.add('visible');
+          });
+          observer.unobserve(entry.target);
+        });
+      },
+      { threshold: 0.08 }
+    );
+
+    groups.forEach((group) => {
+      Array.from(group.children).forEach((item) => {
+        item.classList.add('reveal');
+      });
+      observer.observe(group);
+    });
+  }
+
   document.addEventListener('DOMContentLoaded', () => {
     initScrollBehavior();
     initRevealObserver();
+    initStaggeredCards();
+    initHeroPopoutParallax();
     initActiveNavHighlight();
     initVisitorCounter();
     initTaskbarClocks();

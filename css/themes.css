@@ -42,10 +42,12 @@
 }
 
 [data-theme="dark"] .hero-title {
-  background: linear-gradient(125deg, #ffffff 30%, #bae6fd 70%, #818cf8 100%);
+  background: linear-gradient(120deg, #ffffff 15%, #38bdf8 50%, #a5b4fc 85%, #ffffff 100%);
+  background-size: 220% auto;
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
+  animation: titleGradientShift 8s ease-in-out infinite;
 }
 
 [data-theme="dark"] .site-header.scrolled {
@@ -110,6 +112,27 @@
 [data-theme="light"] .md-code-header {
   color: #cbd5e1;
   border-bottom-color: rgba(255, 255, 255, 0.12);
+}
+
+[data-theme="light"] .hero-title {
+  background: linear-gradient(120deg, #0f172a 20%, #2563eb 60%, #4f46e5 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: titleGradientShift 8s ease-in-out infinite;
+}
+
+[data-theme="light"] .hero-popout-backdrop {
+  background:
+    radial-gradient(circle at 50% 25%, rgba(37, 99, 235, 0.18), transparent 62%),
+    linear-gradient(160deg, #e0f2fe 0%, #eef2ff 55%, #f8fafc 100%);
+  border-color: rgba(37, 99, 235, 0.25);
+  box-shadow: 0 20px 44px -18px rgba(15, 23, 42, 0.18);
+}
+
+[data-theme="light"] .hero-popout-img {
+  filter: drop-shadow(0 16px 22px rgba(15, 23, 42, 0.24));
 }
 
 /* ============================================================================
@@ -197,11 +220,31 @@
 [data-theme="retro90s"] .md-code-block,
 [data-theme="retro90s"] .hero-portrait-wrap,
 [data-theme="retro90s"] .hero-portrait,
+[data-theme="retro90s"] .hero-popout-backdrop,
+[data-theme="retro90s"] .hero-popout-cutout-wrap,
+[data-theme="retro90s"] .popout-float-chip,
 [data-theme="retro90s"] .article-author-avatar-wrap,
 [data-theme="retro90s"] .article-author-avatar,
 [data-theme="retro90s"] .article-ai-note,
 [data-theme="retro90s"] .brand-logo {
   border-radius: 0;
+}
+
+[data-theme="retro90s"] .hero-popout-backdrop {
+  background:
+    linear-gradient(180deg, #13004a 0%, #05001c 100%);
+  border: 2px solid #00f7ff;
+  box-shadow: 6px 6px 0 #ff00d4;
+}
+
+[data-theme="retro90s"] .hero-popout-grid {
+  background-image:
+    linear-gradient(to right, rgba(0, 247, 255, 0.22) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 0, 212, 0.22) 1px, transparent 1px);
+}
+
+[data-theme="retro90s"] .hero-popout-img {
+  filter: drop-shadow(4px 4px 0 rgba(255, 0, 212, 0.55));
 }
 
 [data-theme="retro90s"] .hero-portrait-wrap,
@@ -398,11 +441,23 @@
 [data-theme="win98"] .md-code-block,
 [data-theme="win98"] .hero-portrait-wrap,
 [data-theme="win98"] .hero-portrait,
+[data-theme="win98"] .hero-popout-backdrop,
+[data-theme="win98"] .hero-popout-cutout-wrap,
+[data-theme="win98"] .popout-float-chip,
 [data-theme="win98"] .article-author-avatar-wrap,
 [data-theme="win98"] .article-author-avatar,
 [data-theme="win98"] .article-ai-note,
 [data-theme="win98"] .brand-logo {
   border-radius: 0;
+}
+
+[data-theme="win98"] .hero-popout-backdrop {
+  background: linear-gradient(180deg, #008080 0%, #005f5f 100%);
+  border-top: 2px solid #808080;
+  border-left: 2px solid #808080;
+  border-right: 2px solid #ffffff;
+  border-bottom: 2px solid #ffffff;
+  box-shadow: none;
 }
 
 [data-theme="win98"] .hero-portrait-wrap,
@@ -548,6 +603,16 @@
 
 [data-theme="winxp"] .hero-portrait {
   border-radius: 7px;
+}
+
+[data-theme="winxp"] .hero-popout-backdrop {
+  border-radius: 14px;
+  border: 2px solid #0058e6;
+  background: linear-gradient(180deg, #3b8ef5 0%, #7ec2ff 68%, #54b22c 100%);
+}
+
+[data-theme="winxp"] .hero-popout-cutout-wrap {
+  border-radius: 0 0 12px 12px;
 }
 
 [data-theme="winxp"] .win-titlebar {
@@ -733,11 +798,30 @@
 [data-theme="terminal"] .md-code-block,
 [data-theme="terminal"] .hero-portrait-wrap,
 [data-theme="terminal"] .hero-portrait,
+[data-theme="terminal"] .hero-popout-backdrop,
+[data-theme="terminal"] .hero-popout-cutout-wrap,
+[data-theme="terminal"] .popout-float-chip,
 [data-theme="terminal"] .article-author-avatar-wrap,
 [data-theme="terminal"] .article-author-avatar,
 [data-theme="terminal"] .article-ai-note,
 [data-theme="terminal"] .brand-logo {
   border-radius: 0;
+}
+
+[data-theme="terminal"] .hero-popout-backdrop {
+  background: #020903;
+  border: 1px dashed #33ff66;
+  box-shadow: 0 0 22px rgba(51, 255, 102, 0.2);
+}
+
+[data-theme="terminal"] .hero-popout-grid {
+  background-image:
+    linear-gradient(to right, rgba(51, 255, 102, 0.14) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(51, 255, 102, 0.14) 1px, transparent 1px);
+}
+
+[data-theme="terminal"] .hero-popout-img {
+  filter: grayscale(100%) sepia(100%) hue-rotate(82deg) saturate(210%) contrast(1.06) drop-shadow(0 0 14px rgba(51, 255, 102, 0.35));
 }
 
 [data-theme="terminal"] .hero-portrait-wrap,
