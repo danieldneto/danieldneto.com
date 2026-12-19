@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="retro90s">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>404 — Página não encontrada | Daniel Douglas</title>
+  <meta name="robots" content="noindex, follow" />
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+  <link rel="icon" type="image/png" href="/assets/img/logo_daniel.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('daniel-portfolio-theme');
+        if (saved === '90s') saved = 'retro90s';
+        document.documentElement.setAttribute('data-theme', saved || 'retro90s');
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="/css/base.css" />
+  <link rel="stylesheet" href="/css/layout.css" />
+  <link rel="stylesheet" href="/css/components.css" />
+  <link rel="stylesheet" href="/css/themes.css" />
+</head>
+<body>
+  <main class="main-container" style="min-height: 100vh; justify-content: center; align-items: center;">
+    <section class="t-card" style="max-width: 560px; width: 100%;">
+      <div class="win-titlebar">
+        <span>⚠️ Erro 404 — Página não encontrada</span>
+        <span class="win-ctrls"><span class="win-ctrl-btn">_</span><span class="win-ctrl-btn close">X</span></span>
+      </div>
+      <div class="state-box" style="padding: 40px 28px; gap: 16px;">
+        <img src="/assets/img/logo_daniel.png" alt="Logo Daniel Douglas" width="64" height="64" />
+        <span class="t-badge font-mono">HTTP 404</span>
+        <h1 style="font-size: 1.9rem; font-weight: 900;">Página não encontrada</h1>
+        <p class="t-text-muted" style="font-size: 0.92rem; max-width: 44ch;">
+          O endereço acessado não existe ou foi movido. / The page you are looking for does not exist or has been moved.
+        </p>
+        <div style="display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 6px;">
+          <a href="/" class="t-btn-primary">← Voltar ao Início / Home</a>
+          <a href="/pages/artigos.html" class="t-btn-secondary">Ver Artigos / Articles</a>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

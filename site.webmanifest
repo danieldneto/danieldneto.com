@@ -1,0 +1,22 @@
+{
+  "name": "Daniel Douglas — Portfólio, Currículo & Artigos",
+  "short_name": "Daniel Douglas",
+  "description": "Portfólio, currículo e artigos técnicos de Daniel Douglas Melo Gomes Neto — Desenvolvedor Full Stack & DevOps.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#05001c",
+  "theme_color": "#05001c",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "assets/img/logo_daniel.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="retro90s">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Leitura de Artigo — Daniel Douglas</title>
+  <meta
+    name="description"
+    content="Leitura de artigo técnico de Daniel Douglas sobre Engenharia de Software, IA Local, SDD, DevOps, Linux, Docker, Flutter, Java e Node.js."
+  />
+  <meta name="author" content="Daniel Douglas Melo Gomes Neto" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="theme-color" content="#05001c" />
+
+  <link rel="canonical" href="https://danieldneto.com/pages/artigo.html" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Daniel Douglas" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:title" content="Artigo Técnico — Daniel Douglas" />
+  <meta property="og:description" content="Leitura de artigo técnico no blog de Daniel Douglas." />
+  <meta property="og:url" content="https://danieldneto.com/pages/artigo.html" />
+  <meta property="og:image" content="https://danieldneto.com/assets/img/og-cover.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Artigo Técnico — Daniel Douglas" />
+  <meta name="twitter:description" content="Leitura de artigo técnico no blog de Daniel Douglas." />
+  <meta name="twitter:image" content="https://danieldneto.com/assets/img/og-cover.png" />
+
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
+  <link rel="icon" type="image/png" href="../assets/img/logo_daniel.png" />
+  <link rel="apple-touch-icon" href="../assets/img/logo_daniel.png" />
+  <link rel="manifest" href="../site.webmanifest" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&family=VT323&display=swap"
+    rel="stylesheet"
+  />
+
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('daniel-portfolio-theme');
+        if (saved === '90s') saved = 'retro90s';
+        document.documentElement.setAttribute('data-theme', saved || 'retro90s');
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="../css/base.css" />
+  <link rel="stylesheet" href="../css/layout.css" />
+  <link rel="stylesheet" href="../css/components.css" />
+  <link rel="stylesheet" href="../css/themes.css" />
+</head>
+<body data-root=".." data-page="article">
+  <a href="#conteudo" class="skip-link" data-i18n="skip.content">Pular para o conteúdo principal</a>
+  <div id="scroll-progress" aria-hidden="true"></div>
+
+  <div class="only-90s retro-marquee-bar" aria-label="Letreiro de leitura">
+    <div class="retro-marquee-track" data-i18n="marquee.article">
+      *** LEITOR DE MARKDOWN NATIVO — DANIELDNETO.COM *** ARTIGOS RENDERIZADOS EM TEMPO REAL NO NAVEGADOR ***
+    </div>
+  </div>
+
+  <!-- HEADER UNIFICADO -->
+  <div id="header-shell" class="header-shell">
+    <header id="site-header" class="site-header">
+      <div class="header-inner">
+        <a href="../index.html" class="brand-link">
+          <img src="../assets/img/logo_daniel.png" alt="Logo Daniel Douglas" class="brand-logo" width="32" height="32" />
+          <span>Daniel Douglas</span>
+        </a>
+
+        <nav class="nav-desktop" aria-label="Navegação principal">
+          <a href="../index.html#sobre" class="nav-link" data-i18n="nav.about">Sobre</a>
+          <a href="../index.html#competencias" class="nav-link" data-i18n="nav.skills">Competências</a>
+          <a href="../index.html#experiencia" class="nav-link" data-i18n="nav.experience">Experiência</a>
+          <a href="../index.html#projetos" class="nav-link" data-i18n="nav.projects">Projetos</a>
+          <a href="artigos.html" class="nav-link active" data-i18n="nav.articles">Artigos</a>
+          <a href="../index.html#formacao" class="nav-link" data-i18n="nav.education">Formação</a>
+        </nav>
+
+        <div class="header-right">
+          <div class="header-social-links" aria-label="Redes sociais">
+            <a href="https://github.com/danieldneto" target="_blank" rel="noopener noreferrer" class="t-btn-icon" title="GitHub" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.69-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+            </a>
+            <a href="https://www.linkedin.com/in/danieldneto" target="_blank" rel="noopener noreferrer" class="t-btn-icon" title="LinkedIn" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.26 2.37 4.26 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0Z"/></svg>
+            </a>
+          </div>
+
+          <div class="prefs-wrapper">
+            <button id="prefs-trigger" type="button" class="prefs-trigger" aria-haspopup="true" aria-expanded="false" aria-controls="prefs-popover">
+              <span aria-hidden="true">🎨</span>
+              <span id="prefs-current-theme">Anos 90</span>
+              <span style="opacity: 0.4;" aria-hidden="true">·</span>
+              <span id="prefs-current-lang" class="prefs-lang-pill">PT</span>
+              <span class="chevron" aria-hidden="true">▾</span>
+            </button>
+
+            <button id="mobile-menu-btn" type="button" class="mobile-menu-btn mobile-only" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-drawer">
+              ☰
+            </button>
+
+            <div id="prefs-popover" class="prefs-popover" role="dialog" aria-label="Preferências de tema e idioma">
+              <div class="prefs-section-title" data-i18n="prefs.themeTitle">Tema visual (6 estilos)</div>
+              <div class="prefs-theme-grid">
+                <button type="button" class="prefs-option" data-theme-btn="retro90s">
+                  <span class="prefs-option-left"><span class="theme-swatch" style="background: linear-gradient(135deg, #ff00d4 50%, #00f7ff 50%);"></span><span data-i18n="theme.retro90s">Anos 90</span></span>
+                  <span class="check-mark" aria-hidden="true"></span>
+                </button>
+                <button type="button" class="prefs-option" data-theme-btn="dark">
+                  <span class="prefs-option-left"><span class="theme-swatch" style="background: linear-gradient(135deg, #070b14 50%, #38bdf8 50%);"></span><span data-i18n="theme.dark">Escuro</span></span>
+                  <span class="check-mark" aria-hidden="true"></span>
+                </button>
+                <button type="button" class="prefs-option" data-theme-btn="light">
+                  <span class="prefs-option-left"><span class="theme-swatch" style="background: linear-gradient(135deg, #f8fafc 50%, #2563eb 50%);"></span><span data-i18n="theme.light">Claro</span></span>
+                  <span class="check-mark" aria-hidden="true"></span>
+                </button>
+                <button type="button" class="prefs-option" data-theme-btn="win98">
+                  <span class="prefs-option-left"><span class="theme-swatch" style="background: linear-gradient(135deg, #008080 50%, #c0c0c0 50%);"></span><span data-i18n="theme.win98">Win 98</span></span>
+                  <span class="check-mark" aria-hidden="true"></span>
+                </button>
+                <button type="button" class="prefs-option" data-theme-btn="winxp">
+                  <span class="prefs-option-left"><span class="theme-swatch" style="background: linear-gradient(135deg, #245edb 50%, #54b22c 50%);"></span><span data-i18n="theme.winxp">Win XP</span></span>
+                  <span class="check-mark" aria-hidden="true"></span>
+                </button>
+                <button type="button" class="prefs-option" data-theme-btn="terminal">
+                  <span class="prefs-option-left"><span class="theme-swatch" style="background: linear-gradient(135deg, #030804 50%, #33ff66 50%);"></span><span data-i18n="theme.terminal">Terminal</span></span>
+                  <span class="check-mark" aria-hidden="true"></span>
+                </button>
+              </div>
+              <div class="prefs-divider"></div>
+              <div class="prefs-section-title" data-i18n="prefs.langTitle">Idioma</div>
+              <div class="prefs-lang-list">
+                <button type="button" class="prefs-option active" data-lang-btn="pt-BR"><span>🇧🇷 Português (BR)</span><span class="lang-check" aria-hidden="true">✓</span></button>
+                <button type="button" class="prefs-option" data-lang-btn="en-US"><span>🇺🇸 English (US)</span><span class="lang-check" aria-hidden="true"></span></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <nav id="mobile-drawer" class="mobile-drawer" aria-label="Navegação móvel">
+        <a href="../index.html" class="nav-link" onclick="closeMobileDrawer()" data-i18n="nav.homePortfolio">Início / Portfólio</a>
+        <a href="artigos.html" class="nav-link active" onclick="closeMobileDrawer()" data-i18n="nav.allArticles">Todos os Artigos</a>
+      </nav>
+    </header>
+  </div>
+
+  <main id="conteudo" class="main-container" style="gap: 32px;">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="../index.html" data-i18n="art.breadcrumb.home">Início</a>
+      <span aria-hidden="true">/</span>
+      <a href="artigos.html" data-i18n="art.breadcrumb.articles">Artigos</a>
+      <span aria-hidden="true">/</span>
+      <span id="breadcrumb-article-title" class="t-accent">Carregando...</span>
+    </nav>
+
+    <header class="t-card">
+      <div class="win-titlebar">
+        <span id="article-win-title">📝 artigo.md</span>
+        <span class="win-ctrls"><span class="win-ctrl-btn">_</span><span class="win-ctrl-btn">□</span><span class="win-ctrl-btn close">X</span></span>
+      </div>
+      <div id="article-header" class="article-hero-pad">
+        <p class="t-text-muted">Carregando metadados do artigo...</p>
+      </div>
+    </header>
+
+    <div class="article-reader-layout">
+      <div style="display: flex; flex-direction: column; gap: 24px; min-width: 0;">
+        <article class="t-card">
+          <div class="article-hero-pad">
+            <div id="article-content" class="markdown-prose">
+              <p class="t-text-muted">Carregando conteúdo Markdown...</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Créditos do Autor + Nota de Transparência sobre IA -->
+        <section class="t-card" aria-label="Créditos do autor e transparência editorial">
+          <div class="win-titlebar">
+            <span>✍️ Autor_e_Transparencia.txt</span>
+            <span class="win-ctrls"><span class="win-ctrl-btn">_</span></span>
+          </div>
+          <div class="article-author-box">
+            <div class="article-author-top">
+              <div class="article-author-avatar-wrap">
+                <img
+                  src="../assets/img/foto_perfil.png"
+                  alt="Foto de Daniel Douglas Melo Gomes Neto"
+                  class="article-author-avatar"
+                  width="76"
+                  height="76"
+                />
+              </div>
+              <div class="article-author-info">
+                <span class="font-mono t-accent" style="font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em;" data-i18n="art.author.writtenBy">
+                  Escrito por
+                </span>
+                <h2 class="article-author-name">Daniel Douglas Melo Gomes Neto</h2>
+                <p class="t-text-muted" style="font-size: 0.86rem;" data-i18n="art.author.bio">
+                  Desenvolvedor Full Stack &amp; DevOps · Engenharia de Software, Cloud, Linux, Docker, Java, Node.js e Mobile.
+                </p>
+                <div class="article-author-links">
+                  <a href="https://github.com/danieldneto" target="_blank" rel="noopener noreferrer" class="t-badge">GitHub →</a>
+                  <a href="https://www.linkedin.com/in/danieldneto" target="_blank" rel="noopener noreferrer" class="t-badge">LinkedIn →</a>
+                  <a href="../index.html" class="t-badge t-badge-muted" data-i18n="art.author.portfolio">Ver Portfólio</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="article-ai-note">
+              <span class="article-ai-note-label font-mono" data-i18n="art.author.transparencyLabel">Transparência editorial</span>
+              <p data-i18n-html="art.author.transparencyText">
+                Os temas, experiências práticas, decisões técnicas e revisão final deste artigo são autorais de
+                <strong>Daniel Douglas</strong>, com apoio de <strong>Inteligência Artificial</strong> no aprimoramento
+                da redação, clareza e organização do texto.
+              </p>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <aside id="article-toc-aside" class="article-toc-aside" aria-label="Sumário do artigo">
+        <div class="t-card">
+          <div class="win-titlebar">
+            <span>📑 Sumário</span>
+            <span class="win-ctrls"><span class="win-ctrl-btn">_</span></span>
+          </div>
+          <div class="toc-card-body">
+            <div class="toc-title" data-i18n="art.reader.tocTitle">Neste artigo</div>
+            <ul id="article-toc-list" class="toc-list"></ul>
+            <div class="prefs-divider"></div>
+            <a href="artigos.html" class="t-btn-secondary t-btn-sm" style="width: 100%;" data-i18n="art.reader.backAll">
+              ← Todos os artigos
+            </a>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <nav id="article-prev-next" class="article-nav-grid" aria-label="Navegação entre artigos"></nav>
+
+    <section class="section-block" style="gap: 18px;">
+      <div class="section-header">
+        <div>
+          <span class="section-eyebrow" data-i18n="art.reader.keepReading">// Continue lendo</span>
+          <h2 class="section-title" style="font-size: 1.4rem;" data-i18n="art.reader.relatedTitle">Outros artigos</h2>
+        </div>
+        <a href="artigos.html" class="t-btn-secondary t-btn-sm" data-i18n="art.allBtn">Ver todos os artigos →</a>
+      </div>
+      <div id="article-related-grid" class="articles-grid"></div>
+    </section>
+
+    <footer class="site-footer">
+      <p>
+        © <span id="current-year">2026</span> Daniel Douglas ·
+        <span class="font-mono">danieldneto.com</span>
+      </p>
+      <div class="footer-links">
+        <a href="../index.html" data-i18n="footer.portfolio">Portfólio</a>
+        <a href="artigos.html" data-i18n="nav.articles">Artigos</a>
+        <a href="https://github.com/danieldneto" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/danieldneto" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/danieldneto/danieldneto.com" target="_blank" rel="noopener noreferrer" data-i18n="footer.source">Código deste site</a>
+        <span><span data-i18n="footer.activeTheme">Tema ativo:</span> <strong id="active-theme-label" class="t-accent">Anos 90</strong></span>
+      </div>
+    </footer>
+  </main>
+
+  <aside id="theme-welcome-notice" class="theme-welcome-notice" role="status" aria-live="polite">
+    <div class="theme-welcome-head">
+      <span class="theme-welcome-badge" data-i18n="notice90s.badge">✨ Tema Anos 90 ativo</span>
+      <button type="button" id="notice-90s-close" class="theme-welcome-close" data-i18n-aria="notice90s.closeAria" aria-label="Fechar aviso de tema">×</button>
+    </div>
+    <p class="theme-welcome-text" data-i18n="notice90s.text">
+      Você está vendo o site no tema retrô Anos 90! Prefere um visual moderno? Há mais 5 temas disponíveis (Escuro, Claro, Win 98, Win XP e Terminal).
+    </p>
+    <div class="theme-welcome-actions">
+      <button type="button" id="notice-90s-open-themes" class="t-btn-primary t-btn-sm" data-i18n="notice90s.switchBtn">Ver temas</button>
+      <button type="button" id="notice-90s-dark" class="t-btn-secondary t-btn-sm" data-i18n="notice90s.darkBtn">Ir para Escuro</button>
+    </div>
+  </aside>
+
+  <button id="back-to-top" type="button" class="t-btn-secondary t-btn-sm" aria-label="Voltar ao topo" data-i18n="btn.top">↑ Topo</button>
+  <div id="toast-notice" role="status" aria-live="polite"></div>
+
+  <div class="taskbar-win98">
+    <div class="taskbar-win98-left">
+      <button type="button" data-scroll-top class="win98-start-btn" data-i18n="taskbar.start">Iniciar</button>
+      <span class="win98-task-pill">Leitor_Markdown.exe</span>
+    </div>
+    <div id="clock-win98" class="win98-clock">00:00</div>
+  </div>
+
+  <div class="taskbar-winxp">
+    <div class="taskbar-winxp-left">
+      <button type="button" data-scroll-top class="winxp-start-btn" data-i18n="taskbar.startXp">iniciar</button>
+      <span class="winxp-task-pill">Leitor de Artigo — Daniel Douglas</span>
+    </div>
+    <div id="clock-winxp" class="winxp-clock">00:00</div>
+  </div>
+
+  <script src="../js/i18n.js"></script>
+  <script src="../js/theme.js"></script>
+  <script src="../js/markdown.js"></script>
+  <script src="../js/articles.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>
