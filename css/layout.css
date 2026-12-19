@@ -15,10 +15,17 @@
   width: 100%;
   max-width: var(--container-max);
   margin: 0 auto;
-  padding: 28px 20px 64px;
+  padding: 20px 14px 56px;
   display: flex;
   flex-direction: column;
-  gap: 72px;
+  gap: 52px;
+}
+
+@media (min-width: 640px) {
+  .main-container {
+    padding: 28px 20px 64px;
+    gap: 68px;
+  }
 }
 
 @media (min-width: 768px) {
@@ -42,7 +49,13 @@
 }
 
 .header-shell.scrolled {
-  padding: 12px 16px 0;
+  padding: 8px 10px 0;
+}
+
+@media (min-width: 640px) {
+  .header-shell.scrolled {
+    padding: 12px 16px 0;
+  }
 }
 
 .site-header {
@@ -77,23 +90,41 @@
 .header-inner {
   max-width: var(--container-max);
   margin: 0 auto;
-  padding: 12px 20px;
+  padding: 10px 12px;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 16px;
+  gap: 8px;
+  min-width: 0;
+}
+
+@media (min-width: 640px) {
+  .header-inner {
+    padding: 12px 20px;
+    gap: 16px;
+  }
 }
 
 .brand-link {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
   font-family: var(--font-display);
   font-weight: 800;
-  font-size: 1.05rem;
+  font-size: 0.94rem;
   letter-spacing: -0.02em;
   white-space: nowrap;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
   transition: opacity 0.2s ease;
+}
+
+@media (min-width: 640px) {
+  .brand-link {
+    gap: 10px;
+    font-size: 1.05rem;
+  }
 }
 
 .brand-link:hover {
@@ -101,12 +132,19 @@
 }
 
 .brand-logo {
-  width: 32px;
-  height: 32px;
+  width: 28px;
+  height: 28px;
   object-fit: contain;
   flex-shrink: 0;
   border-radius: 8px;
   transition: transform 0.22s var(--ease-out-expo);
+}
+
+@media (min-width: 640px) {
+  .brand-logo {
+    width: 32px;
+    height: 32px;
+  }
 }
 
 .brand-link:hover .brand-logo {
@@ -221,10 +259,17 @@
    HERO SECTION (2-COLUMN EDITORIAL + TECHNICAL BENTO)
    ============================================================================ */
 .hero-body {
-  padding: 28px 22px;
+  padding: 20px 16px;
   display: flex;
   flex-direction: column;
-  gap: 28px;
+  gap: 22px;
+}
+
+@media (min-width: 640px) {
+  .hero-body {
+    padding: 28px 24px;
+    gap: 28px;
+  }
 }
 
 @media (min-width: 768px) {
@@ -236,8 +281,8 @@
 
 .hero-grid {
   display: grid;
-  grid-template-columns: 1fr;
-  gap: 32px;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 24px;
   align-items: center;
 }
 
@@ -251,7 +296,8 @@
 .hero-intro {
   display: flex;
   flex-direction: column;
-  gap: 18px;
+  gap: 16px;
+  min-width: 0;
 }
 
 .hero-meta-row {
@@ -262,23 +308,30 @@
 }
 
 .hero-title {
-  font-size: clamp(2rem, 4.4vw, 3.25rem);
+  font-size: clamp(1.55rem, 6.2vw, 3.25rem);
   font-weight: 900;
-  line-height: 1.07;
+  line-height: 1.1;
   letter-spacing: -0.03em;
+  overflow-wrap: break-word;
 }
 
 .hero-role {
-  font-size: clamp(1rem, 1.5vw, 1.15rem);
+  font-size: clamp(0.92rem, 2.2vw, 1.15rem);
   font-weight: 600;
   color: var(--accent);
   line-height: 1.45;
 }
 
 .hero-bio {
-  font-size: 0.96rem;
-  line-height: 1.72;
+  font-size: 0.92rem;
+  line-height: 1.7;
   color: var(--text-muted);
+}
+
+@media (min-width: 640px) {
+  .hero-bio {
+    font-size: 0.96rem;
+  }
 }
 
 .hero-actions {
@@ -299,13 +352,21 @@
 
 /* Right Vision Panel */
 .vision-panel {
-  padding: 22px;
+  padding: 16px;
   border-radius: var(--radius);
   border: 1px solid var(--border);
   background: var(--bg-subtle);
   display: flex;
   flex-direction: column;
-  gap: 18px;
+  gap: 16px;
+  min-width: 0;
+}
+
+@media (min-width: 640px) {
+  .vision-panel {
+    padding: 22px;
+    gap: 18px;
+  }
 }
 
 .vision-header {
@@ -318,13 +379,20 @@
 .vision-profile-row {
   display: flex;
   align-items: center;
-  gap: 16px;
+  gap: 12px;
+  min-width: 0;
+}
+
+@media (min-width: 640px) {
+  .vision-profile-row {
+    gap: 16px;
+  }
 }
 
 .hero-portrait-wrap {
-  width: 92px;
-  height: 92px;
-  border-radius: 18px;
+  width: 76px;
+  height: 76px;
+  border-radius: 16px;
   padding: 3px;
   background: linear-gradient(135deg, var(--accent), var(--accent-2, var(--accent)));
   box-shadow: 0 10px 26px -10px rgba(0, 0, 0, 0.55);
@@ -335,6 +403,14 @@
 
 .hero-portrait-wrap:hover {
   transform: translateY(-2px) scale(1.02);
+}
+
+@media (min-width: 640px) {
+  .hero-portrait-wrap {
+    width: 92px;
+    height: 92px;
+    border-radius: 18px;
+  }
 }
 
 @media (min-width: 768px) {
@@ -349,8 +425,14 @@
   height: 100%;
   object-fit: cover;
   object-position: center top;
-  border-radius: 15px;
+  border-radius: 13px;
   background: #121214;
+}
+
+@media (min-width: 640px) {
+  .hero-portrait {
+    border-radius: 15px;
+  }
 }
 
 .vision-profile-meta {
@@ -374,15 +456,28 @@
 .metrics-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 12px;
+  gap: 10px;
+}
+
+@media (min-width: 640px) {
+  .metrics-grid {
+    gap: 12px;
+  }
 }
 
 .metric-card {
-  padding: 15px 16px;
+  padding: 12px;
   border-radius: calc(var(--radius) - 4px);
   border: 1px solid var(--border);
   background: var(--bg-card);
+  min-width: 0;
   transition: transform 0.22s var(--ease-out-expo), border-color 0.22s ease;
+}
+
+@media (min-width: 640px) {
+  .metric-card {
+    padding: 15px 16px;
+  }
 }
 
 .metric-card:hover {
@@ -392,16 +487,29 @@
 
 .metric-value {
   font-family: var(--font-display);
-  font-size: 1.38rem;
+  font-size: 1.1rem;
   font-weight: 800;
   color: var(--accent);
   line-height: 1.15;
+  overflow-wrap: break-word;
+}
+
+@media (min-width: 640px) {
+  .metric-value {
+    font-size: 1.38rem;
+  }
 }
 
 .metric-label {
-  font-size: 0.76rem;
+  font-size: 0.72rem;
   color: var(--text-muted);
   margin-top: 4px;
+}
+
+@media (min-width: 640px) {
+  .metric-label {
+    font-size: 0.76rem;
+  }
 }
 
 .vision-stack-bar {
@@ -425,8 +533,8 @@
    ============================================================================ */
 .skills-grid {
   display: grid;
-  grid-template-columns: 1fr;
-  gap: 18px;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
 }
 
 @media (min-width: 720px) {
@@ -505,13 +613,14 @@
    ============================================================================ */
 .projects-grid {
   display: grid;
-  grid-template-columns: 1fr;
-  gap: 20px;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 18px;
 }
 
 @media (min-width: 768px) {
   .projects-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
   }
 }
 
@@ -520,13 +629,14 @@
    ============================================================================ */
 .articles-grid {
   display: grid;
-  grid-template-columns: 1fr;
-  gap: 20px;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 18px;
 }
 
 @media (min-width: 768px) {
   .articles-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
   }
 }
 
@@ -539,9 +649,14 @@
 /* Article Reader Page (2 columns on desktop: content + sticky TOC) */
 .article-reader-layout {
   display: grid;
-  grid-template-columns: 1fr;
-  gap: 28px;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 24px;
   align-items: start;
+}
+
+.article-toc-aside {
+  position: static;
+  min-width: 0;
 }
 
 @media (min-width: 1040px) {
@@ -549,11 +664,10 @@
     grid-template-columns: minmax(0, 1fr) 260px;
     gap: 36px;
   }
-}
-
-.article-toc-aside {
-  position: sticky;
-  top: 96px;
+  .article-toc-aside {
+    position: sticky;
+    top: 96px;
+  }
 }
 
 /* ============================================================================
@@ -561,13 +675,14 @@
    ============================================================================ */
 .education-grid {
   display: grid;
-  grid-template-columns: 1fr;
-  gap: 20px;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 18px;
 }
 
 @media (min-width: 768px) {
   .education-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
   }
 }
 
@@ -575,10 +690,17 @@
    CONTACT & FOOTER
    ============================================================================ */
 .contact-card-body {
-  padding: 28px 24px;
+  padding: 20px 16px;
   display: flex;
   flex-direction: column;
-  gap: 22px;
+  gap: 18px;
+}
+
+@media (min-width: 640px) {
+  .contact-card-body {
+    padding: 28px 24px;
+    gap: 22px;
+  }
 }
 
 @media (min-width: 768px) {

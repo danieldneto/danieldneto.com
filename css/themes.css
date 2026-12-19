@@ -149,6 +149,20 @@
   font-family: var(--font-mono);
 }
 
+@media (max-width: 639px) {
+  [data-theme="retro90s"] {
+    --card-shadow: 4px 4px 0px #ff00d4;
+    --nav-shadow-scrolled: 4px 4px 0px #ff00d4, 0 0 16px rgba(0, 247, 255, 0.3);
+  }
+  [data-theme="retro90s"] body,
+  [data-theme="terminal"] body {
+    font-size: 14.5px;
+  }
+  [data-theme="retro90s"] .hero-title {
+    font-size: clamp(1.38rem, 6vw, 1.95rem);
+  }
+}
+
 [data-theme="retro90s"] h1,
 [data-theme="retro90s"] h2,
 [data-theme="retro90s"] h3 {
@@ -305,6 +319,16 @@
   font-weight: 700;
   align-items: center;
   justify-content: space-between;
+  gap: 8px;
+  min-width: 0;
+}
+
+[data-theme="win98"] .win-titlebar > span:first-child,
+[data-theme="winxp"] .win-titlebar > span:first-child {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  min-width: 0;
 }
 
 [data-theme="win98"] .win-ctrls {
@@ -533,6 +557,8 @@
   font-weight: 700;
   align-items: center;
   justify-content: space-between;
+  gap: 8px;
+  min-width: 0;
   border-radius: 5px 5px 0 0;
   text-shadow: 1px 1px 1px rgba(0, 0, 0, 0.45);
 }
