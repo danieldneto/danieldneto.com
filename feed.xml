@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Daniel Douglas — Artigos &amp; Notas de Engenharia</title>
+    <link>https://danieldneto.com/pages/artigos.html</link>
+    <description>Artigos técnicos de Daniel Douglas Melo Gomes Neto sobre IA Local, Privacidade, Spec-Driven Development (SDD), DevOps, Linux, Docker, Flutter, Java e Node.js.</description>
+    <language>pt-BR</language>
+    <lastBuildDate>Sat, 19 Dec 2026 22:45:00 -0300</lastBuildDate>
+    <atom:link href="https://danieldneto.com/feed.xml" rel="self" type="application/rss+xml" />
+    <image>
+      <url>https://danieldneto.com/assets/img/logo_daniel.png</url>
+      <title>Daniel Douglas</title>
+      <link>https://danieldneto.com/</link>
+    </image>
+
+    <item>
+      <title>IA Local e Privacidade: Por Que Evitar Enviar Dados Sensíveis para a Nuvem</title>
+      <link>https://danieldneto.com/pages/artigo.html?slug=ia-local-privacidade-dados-sensiveis</link>
+      <guid isPermaLink="true">https://danieldneto.com/pages/artigo.html?slug=ia-local-privacidade-dados-sensiveis</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 -0300</pubDate>
+      <category>IA &amp; Segurança</category>
+      <description>Entenda os riscos de colar dados críticos em IAs externas, conheça ferramentas maduras de IA local e aplique uma matriz prática de classificação de dados.</description>
+    </item>
+
+    <item>
+      <title>IA para Aprendizado na Engenharia de Software — e Não Vibe Coding</title>
+      <link>https://danieldneto.com/pages/artigo.html?slug=ia-para-aprendizado-nao-vibe-coding</link>
+      <guid isPermaLink="true">https://danieldneto.com/pages/artigo.html?slug=ia-para-aprendizado-nao-vibe-coding</guid>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 -0300</pubDate>
+      <category>Engenharia &amp; Carreira</category>
+      <description>Por que o vibe coding gera sistemas frágeis e estagna a carreira, e como transformar a IA em mentor técnico, revisor de código e parceiro de estudo.</description>
+    </item>
+
+    <item>
+      <title>Spec-Driven Development (SDD): Especificações Claras para Aprimorar o Desenvolvimento</title>
+      <link>https://danieldneto.com/pages/artigo.html?slug=sdd-spec-driven-development-na-pratica</link>
+      <guid isPermaLink="true">https://danieldneto.com/pages/artigo.html?slug=sdd-spec-driven-development-na-pratica</guid>
+      <pubDate>Sat, 12 Dec 2026 12:00:00 -0300</pubDate>
+      <category>Arquitetura &amp; Processo</category>
+      <description>Conheça o fluxo Spec → Plano → Implementação → Verificação, veja um modelo real de spec em Markdown e saiba como adotar SDD sem burocracia.</description>
+    </item>
+
+    <item>
+      <title>Arquitetura Offline-First no Flutter com Motor em C# e Google ML Kit</title>
+      <link>https://danieldneto.com/pages/artigo.html?slug=arquitetura-offline-first-flutter-csharp-ocr</link>
+      <guid isPermaLink="true">https://danieldneto.com/pages/artigo.html?slug=arquitetura-offline-first-flutter-csharp-ocr</guid>
+      <pubDate>Wed, 18 Nov 2026 12:00:00 -0300</pubDate>
+      <category>Mobile &amp; Arquitetura</category>
+      <description>Decisões de engenharia por trás de apps offline-first em Flutter e Dart com motor nativo em C# e Google ML Kit para OCR local.</description>
+    </item>
+
+    <item>
+      <title>Docker e Linux em Produção: Checklist de Segurança, Logs e Automação</title>
+      <link>https://danieldneto.com/pages/artigo.html?slug=docker-linux-producao-boas-praticas</link>
+      <guid isPermaLink="true">https://danieldneto.com/pages/artigo.html?slug=docker-linux-producao-boas-praticas</guid>
+      <pubDate>Mon, 05 Oct 2026 12:00:00 -0300</pubDate>
+      <category>DevOps &amp; Infraestrutura</category>
+      <description>Um guia prático sobre imagens enxutas, usuários non-root, políticas de restart, rotação de logs, backups e automação com Bash e CI/CD.</description>
+    </item>
+
+    <item>
+      <title>CNPJ Alfanumérico na Prática: Validação, APIs e Adequação à LGPD</title>
+      <link>https://danieldneto.com/pages/artigo.html?slug=padrao-alfanumerico-cnpj-engenharia</link>
+      <guid isPermaLink="true">https://danieldneto.com/pages/artigo.html?slug=padrao-alfanumerico-cnpj-engenharia</guid>
+      <pubDate>Sat, 22 Aug 2026 12:00:00 -0300</pubDate>
+      <category>Backend &amp; Engenharia</category>
+      <description>Entenda como adaptar schemas SQL, regras de validação em módulo 11 com tabela ASCII e políticas de privacidade em consultas empresariais.</description>
+    </item>
+
+    <item>
+      <title>Projetando APIs RESTful Resilientes com Spring Boot e Node.js</title>
+      <link>https://danieldneto.com/pages/artigo.html?slug=apis-resilientes-spring-boot-nodejs</link>
+      <guid isPermaLink="true">https://danieldneto.com/pages/artigo.html?slug=apis-resilientes-spring-boot-nodejs</guid>
+      <pubDate>Fri, 10 Jul 2026 12:00:00 -0300</pubDate>
+      <category>Backend &amp; APIs</category>
+      <description>Boas práticas que aplico no desenvolvimento de APIs corporativas em Java (Spring Boot) e Node.js, do versionamento ao monitoramento.</description>
+    </item>
+  </channel>
+</rss>

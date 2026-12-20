@@ -134,6 +134,29 @@
     });
   }
 
+  function initCopyEmailButtons() {
+    const buttons = document.querySelectorAll('[data-copy-email]');
+    if (!buttons.length) return;
+
+    const email = ['contato', 'danieldneto.com'].join('@');
+
+    buttons.forEach((btn) => {
+      btn.addEventListener('click', async () => {
+        const msg =
+          window.I18N && window.I18N.t
+            ? window.I18N.t('email.copiedToast')
+            : `E-mail copiado: ${email}`;
+
+        try {
+          await navigator.clipboard.writeText(email);
+          if (window.showToast) window.showToast(msg);
+        } catch (e) {
+          window.location.href = `mailto:${email}`;
+        }
+      });
+    });
+  }
+
   function initFooterYear() {
     const yearEl = document.getElementById('current-year');
     if (yearEl) {
@@ -209,6 +232,7 @@
     initVisitorCounter();
     initTaskbarClocks();
     initResumePrintButtons();
+    initCopyEmailButtons();
     initFooterYear();
   });
 })();

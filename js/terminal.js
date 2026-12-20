@@ -61,8 +61,10 @@
 
       links: () =>
         'Site:      https://danieldneto.com\n' +
+        'E-mail:    contato@danieldneto.com\n' +
         'GitHub:    https://github.com/danieldneto\n' +
-        'LinkedIn:  https://www.linkedin.com/in/danieldneto',
+        'LinkedIn:  https://www.linkedin.com/in/danieldneto\n' +
+        'RSS Feed:  https://danieldneto.com/feed.xml',
 
       artigos: () => {
         const engine = window.ArticlesEngine;

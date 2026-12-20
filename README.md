@@ -44,6 +44,8 @@ Construído com **HTML5, CSS3 e JavaScript puro (Vanilla JS)**, sem frameworks p
 .
 ├── index.html                  # Página inicial (Portfólio, Currículo e vitrine de artigos)
 ├── 404.html                    # Página personalizada de erro 404
+├── _headers                    # Cabeçalhos de segurança HTTP e cache de assets estáticos
+├── feed.xml                    # Feed RSS 2.0 dos artigos técnicos
 ├── robots.txt                  # Regras de indexação para buscadores
 ├── sitemap.xml                 # Mapa do site com todas as páginas e artigos
 ├── site.webmanifest            # Manifesto PWA / metadados do navegador
@@ -168,5 +170,7 @@ Depois, acesse `http://localhost:8080` no navegador.
 **Daniel Douglas Melo Gomes Neto** — Goiânia - GO, Brasil
 
 - **Site**: [danieldneto.com](https://danieldneto.com)
+- **E-mail**: `contato@danieldneto.com`
+- **RSS**: [danieldneto.com/feed.xml](https://danieldneto.com/feed.xml)
 - **GitHub**: [github.com/danieldneto](https://github.com/danieldneto)
 - **LinkedIn**: [linkedin.com/in/danieldneto](https://www.linkedin.com/in/danieldneto)
