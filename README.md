@@ -52,7 +52,7 @@ Construído com **HTML5, CSS3 e JavaScript puro (Vanilla JS)**, sem frameworks p
 │   ├── favicon.svg             # Favicon em SVG gerado a partir da logo
 │   └── img/
 │       ├── foto_perfil.png             # Foto de perfil usada no currículo (PDF) e créditos dos artigos
-│       ├── foto_perfil_sem_fundo.png   # Recorte sem fundo usado no efeito 3D pop-out do Hero
+│       ├── foto_perfil_sem_fundo.webp  # Recorte sem fundo otimizado usado no efeito 3D pop-out do Hero
 │       ├── logo_daniel.png             # Logo usada no cabeçalho e como favicon PNG
 │       └── og-cover.png                # Imagem 1200x630 para pré-visualização em compartilhamentos
 ├── css/
