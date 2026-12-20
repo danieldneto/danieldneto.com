@@ -62,6 +62,7 @@
       'vision.years': 'Anos de experiência',
       'vision.fullstack': 'Web, Mobile & APIs',
       'vision.devops': 'Linux, Docker & AWS',
+      'vision.degree': 'Eng. de Software',
       'vision.articles': 'Artigos publicados',
       'vision.stackLabel': 'Stack principal no dia a dia',
 
@@ -256,6 +257,7 @@
       'vision.years': 'Years of experience',
       'vision.fullstack': 'Web, Mobile & APIs',
       'vision.devops': 'Linux, Docker & AWS',
+      'vision.degree': 'Software Eng.',
       'vision.articles': 'Published articles',
       'vision.stackLabel': 'Core daily stack',
 
@@ -455,6 +457,11 @@
     document.querySelectorAll('[data-i18n-aria]').forEach((el) => {
       const key = el.getAttribute('data-i18n-aria');
       if (key) el.setAttribute('aria-label', t(key));
+    });
+
+    document.querySelectorAll('[data-i18n-title]').forEach((el) => {
+      const key = el.getAttribute('data-i18n-title');
+      if (key) el.setAttribute('title', t(key));
     });
 
     const langPill = document.getElementById('prefs-current-lang');

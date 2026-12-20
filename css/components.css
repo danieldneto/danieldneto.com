@@ -198,6 +198,34 @@
   border-color: var(--border);
 }
 
+.hero-icon-btn {
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-subtle);
+  color: var(--text);
+  border: 1px solid var(--border-strong, var(--border));
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: transform 0.18s ease, border-color 0.18s ease, background-color 0.18s ease, color 0.18s ease;
+}
+
+.hero-icon-btn:hover {
+  transform: translateY(-1px);
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.hero-icon-btn svg {
+  width: 18px;
+  height: 18px;
+}
+
 .t-btn-icon svg,
 .social-pill svg {
   width: 16px;

@@ -363,9 +363,9 @@
     </section>
 
     <!-- ====================================================================
-         SEÇÃO 1: HERO
+         SEÇÃO 1: HERO — COMPOSIÇÃO EDITORIAL EM CAMADAS (TYPOGRAPHY + POP-OUT)
          ==================================================================== -->
-    <section id="sobre" class="t-card reveal visible">
+    <section id="sobre" class="hero-canvas reveal visible">
       <div class="win-titlebar">
         <span>👤 Apresentação — Daniel_Douglas.exe</span>
         <span class="win-ctrls">
@@ -375,21 +375,63 @@
         </span>
       </div>
 
-      <div class="hero-body">
-        <div class="hero-grid">
-          <!-- Coluna Esquerda: Nome em destaque + Apresentação -->
-          <div class="hero-intro">
-            <div class="hero-name-group hero-anim-1">
-              <h1 class="hero-title">
-                Daniel Douglas
-                <span class="hero-surname">Melo Gomes Neto</span>
-              </h1>
-              <p class="hero-role" data-i18n="hero.role">
-                Desenvolvedor Full Stack &amp; DevOps · Infraestrutura, Cloud, Java, Node.js &amp; Mobile
-              </p>
+      <div class="hero-editorial">
+        <!-- Palco tipográfico monumental + Foto sem fundo em profundidade 3D -->
+        <div class="hero-stage">
+          <!-- Camada 1 (fundo): Tipografia gigante + arco orbital animado -->
+          <div class="hero-type-backdrop hero-anim-1">
+            <h1 class="hero-monumental-title" aria-label="Daniel Douglas Melo Gomes Neto">
+              <span class="hero-word-solid">DANIEL</span>
+              <span class="hero-word-outline">DOUGLAS</span>
+            </h1>
+            <p class="hero-signature hero-anim-2">
+              <span class="hero-signature-trace" aria-hidden="true"></span>
+              <span>Melo Gomes Neto</span>
+            </p>
+          </div>
+
+          <!-- Camada 2 (frente): Pedestal geométrico + retrato saindo do fundo -->
+          <div id="hero-popout-stage" class="hero-figure-stage hero-anim-2">
+            <!-- Arco técnico orbital girando suavemente atrás dos ombros -->
+            <svg class="hero-orbit-svg" viewBox="0 0 320 320" fill="none" aria-hidden="true">
+              <circle cx="160" cy="160" r="146" class="orbit-ring-outer" />
+              <circle cx="160" cy="160" r="122" class="orbit-ring-inner" />
+              <circle cx="306" cy="160" r="4" class="orbit-node" />
+              <circle cx="14" cy="160" r="3" class="orbit-node" />
+            </svg>
+
+            <div id="hero-popout-backdrop" class="hero-pedestal" aria-hidden="true">
+              <div class="hero-pedestal-glow"></div>
             </div>
 
-            <p class="hero-bio hero-anim-2" data-i18n="hero.bio">
+            <div class="hero-figure-mask">
+              <img
+                id="hero-popout-img"
+                src="assets/img/foto_perfil_sem_fundo.png"
+                alt="Foto de Daniel Douglas Melo Gomes Neto"
+                class="hero-figure-img"
+                width="360"
+                height="360"
+              />
+            </div>
+          </div>
+        </div>
+
+        <!-- Linha de horizonte animada que ancora a composição inteira -->
+        <div class="hero-horizon-rule" aria-hidden="true">
+          <span class="horizon-dot"></span>
+          <span class="horizon-line"></span>
+          <span class="horizon-dot"></span>
+        </div>
+
+        <!-- Grade inferior editorial aberta (sem boxes pesados, separada por filetes finos) -->
+        <div class="hero-editorial-footer hero-anim-3">
+          <!-- Bloco A: Cargo + Bio + Ações + Links -->
+          <div class="hero-editorial-bio-col">
+            <p class="hero-role" data-i18n="hero.role">
+              Desenvolvedor Full Stack &amp; DevOps · Infraestrutura, Cloud, Java, Node.js &amp; Mobile
+            </p>
+            <p class="hero-bio" data-i18n="hero.bio">
               Desenvolvedor Full Stack com mais de 4 anos de atuação unindo Engenharia de Software,
               Infraestrutura de TI, Cloud (AWS) e cultura DevOps (Docker, Linux, CI/CD, Git e automação de deploy).
               Experiência sólida na construção de APIs RESTful, sistemas web e aplicativos mobile multiplataforma
@@ -398,100 +440,88 @@
               graduando em Engenharia de Software pela Faculdade SENAI FATESG.
             </p>
 
-            <div class="hero-actions hero-anim-3">
+            <div class="hero-actions">
               <a href="#projetos" class="t-btn-primary" data-i18n="hero.btnProjects">Ver Projetos</a>
               <a href="pages/artigos.html" class="t-btn-secondary" data-i18n="hero.btnArticles">Ler Artigos</a>
-              <button type="button" class="t-btn-ghost" data-print-cv>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <button
+                type="button"
+                class="hero-icon-btn"
+                data-print-cv
+                title="Imprimir / PDF (CV)"
+                aria-label="Imprimir / PDF (CV)"
+                data-i18n-title="hero.btnPrint"
+                data-i18n-aria="hero.btnPrint"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <polyline points="6 9 6 2 18 2 18 9"></polyline>
                   <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
                   <rect x="6" y="14" width="12" height="8"></rect>
                 </svg>
-                <span data-i18n="hero.btnPrint">Imprimir / PDF (CV)</span>
               </button>
-            </div>
-
-            <div class="hero-socials hero-anim-4" aria-label="Links sociais de Daniel Douglas">
-              <a href="https://github.com/danieldneto" target="_blank" rel="noopener noreferrer" class="social-pill">
+              <a
+                href="https://github.com/danieldneto"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="hero-icon-btn"
+                title="GitHub"
+                aria-label="GitHub"
+              >
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                   <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.69-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
                 </svg>
-                <span>GitHub</span>
               </a>
-
-              <a href="https://www.linkedin.com/in/danieldneto" target="_blank" rel="noopener noreferrer" class="social-pill">
+              <a
+                href="https://www.linkedin.com/in/danieldneto"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="hero-icon-btn"
+                title="LinkedIn"
+                aria-label="LinkedIn"
+              >
                 <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                   <path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.26 2.37 4.26 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0Z"/>
                 </svg>
-                <span>LinkedIn</span>
               </a>
             </div>
           </div>
 
-          <!-- Coluna Direita: Palco 3D Pop-Out com foto sem fundo -->
-          <div class="hero-visual-col hero-anim-2">
-            <div id="hero-popout-stage" class="hero-popout-stage">
-              <div id="hero-popout-backdrop" class="hero-popout-backdrop" aria-hidden="true">
-                <div class="hero-popout-grid"></div>
-                <div class="hero-popout-glow"></div>
+          <!-- Bloco B: Telemetria / Métricas editoriais por filetes -->
+          <aside class="hero-editorial-specs" aria-label="Resumo técnico">
+            <div class="spec-rail-grid">
+              <div class="spec-rail-item">
+                <span class="spec-index font-mono">01</span>
+                <strong class="spec-value">4+</strong>
+                <span class="spec-label" data-i18n="vision.years">Anos de experiência</span>
               </div>
-
-              <span class="popout-float-chip popout-chip-top" aria-hidden="true">
-                <span class="popout-chip-dot"></span>
-                Full Stack
-              </span>
-
-              <span class="popout-float-chip popout-chip-bottom" aria-hidden="true">
-                <span class="popout-chip-dot"></span>
-                DevOps · AWS
-              </span>
-
-              <div class="hero-popout-cutout-wrap">
-                <img
-                  id="hero-popout-img"
-                  src="assets/img/foto_perfil_sem_fundo.png"
-                  alt="Foto de Daniel Douglas Melo Gomes Neto"
-                  class="hero-popout-img"
-                  width="340"
-                  height="340"
-                />
+              <div class="spec-rail-item">
+                <span class="spec-index font-mono">02</span>
+                <strong class="spec-value">Full Stack</strong>
+                <span class="spec-label" data-i18n="vision.fullstack">Web, Mobile &amp; APIs</span>
+              </div>
+              <div class="spec-rail-item">
+                <span class="spec-index font-mono">03</span>
+                <strong class="spec-value">DevOps</strong>
+                <span class="spec-label" data-i18n="vision.devops">Linux, Docker &amp; AWS</span>
+              </div>
+              <div class="spec-rail-item">
+                <span class="spec-index font-mono">04</span>
+                <strong class="spec-value">2027</strong>
+                <span class="spec-label" data-i18n="vision.degree">Eng. de Software</span>
               </div>
             </div>
-          </div>
+
+            <div class="hero-stack-inline">
+              <span class="vision-stack-label" data-i18n="vision.stackLabel">Stack principal no dia a dia</span>
+              <div class="t-badge-list">
+                <span class="t-badge">Java / Spring</span>
+                <span class="t-badge">Node.js / TS</span>
+                <span class="t-badge">React &amp; Flutter</span>
+                <span class="t-badge">Docker &amp; Linux</span>
+                <span class="t-badge">AWS</span>
+              </div>
+            </div>
+          </aside>
         </div>
-
-        <!-- Faixa de Métricas & Stack Principal (4 colunas no desktop) -->
-        <aside class="hero-metrics-panel hero-anim-5" aria-label="Resumo técnico">
-          <div class="metrics-grid">
-            <div class="metric-card">
-              <div class="metric-value">4+</div>
-              <div class="metric-label" data-i18n="vision.years">Anos de experiência</div>
-            </div>
-            <div class="metric-card">
-              <div class="metric-value">Full Stack</div>
-              <div class="metric-label" data-i18n="vision.fullstack">Web, Mobile &amp; APIs</div>
-            </div>
-            <div class="metric-card">
-              <div class="metric-value">DevOps</div>
-              <div class="metric-label" data-i18n="vision.devops">Linux, Docker &amp; AWS</div>
-            </div>
-            <div class="metric-card">
-              <div class="metric-value" data-articles-total>—</div>
-              <div class="metric-label" data-i18n="vision.articles">Artigos publicados</div>
-            </div>
-          </div>
-
-          <div class="vision-stack-bar">
-            <span class="vision-stack-label" data-i18n="vision.stackLabel">Stack principal no dia a dia</span>
-            <div class="t-badge-list">
-              <span class="t-badge">Java / Spring</span>
-              <span class="t-badge">Node.js / TS</span>
-              <span class="t-badge">React &amp; Flutter</span>
-              <span class="t-badge">Docker &amp; Linux</span>
-              <span class="t-badge">AWS</span>
-            </div>
-          </div>
-        </aside>
 
         <!-- Faixa inferior exclusiva do tema Anos 90 -->
         <div class="retro-bottom-strip">
